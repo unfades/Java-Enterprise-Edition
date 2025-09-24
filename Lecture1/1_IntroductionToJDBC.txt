@@ -1,0 +1,96 @@
+JDBC
+
+The Unofficial Full Form of JDBC is JavaDatabase Connectivity.
+
+It is an API used for connecting programs written in Java with the Relational Database.
+
+What is an API? (at your current level of knowledge)
+
+a collection of classes and interfaces, kind of like a package.
+
+A Java Application can connect with an RDBMS with JDBC.
+
+You cannot connect to MongoDB using JDBC.
+
+Spring offers connectivity with RDBMS and also MongoDB both.
+
+You cannot learn spring without knowing JDBC, Servlets, etc.
+--------------------------------------------------------------------
+
+Java <-> JDBC <-> RDBMS
+
+The speciality of JDBC is that it can connect to Oracle, MySQl, SQLite, PostgresQL,
+etc.
+
+A total of 27 RDBMSes in the world. We can connect them all with JDBC for our
+Java Applications.
+
+
+JDBC is Database Independant technology. If Oracle asks for money, switch to another.
+Just code with JDBC.
+---------------------------------------------------------------------
+What is JDBC?
+
+1. The Word JDBC Unofficialy stands for 'Java Database Connectivity' and it is an API
+developed by the Java Team which allows Java Programs to talk to any RDBMS(SQL databases).
+
+SQL is the language that allows a DBMS to talk to a database.
+
+2. JDBC was launched along with Java in 1996 as JDBC 1.0 and its current latest version
+is JDBC 4.3
+
+3. The word API stands for Application Programming Interface and we can say it is a collection
+of predefined classes and interfaces which help a programmer perform some kind of action.
+So we can say that JDBC API helps a Java Programmer to communicate with any RDBMS using a 
+set of predefined classes and interfaces.
+
+---------------------------------------------------------------------------
+
+Drivers are software that tell devices how to communicate with each other once
+installed.
+
+Now Java connects to JDBC, JDBC connects to the Java Manager and the Java Manager
+talks using drivers it has for different RDBMSes whichever we are connecting to.
+
+Actually when we are using JDBC we are using the DriverManager class.
+DriverManager is like the boss and different drivers are waiters.
+
+You need to add try catch because in the DriverManager class uses checked exceptions.
+Then we gotta use try catch.
+
+Drivers give the exceptions.
+
+SQLException is the class which is used for this.
+If theres an exception in JDBC programming, then its an SQL Exception.
+And it is a checked exception.
+
+-------------------------------------------------------------------------------------
+
+How does JDBC Manage Connections to the Database?
+
+1. JDBC uses drivers to connect to the Databases.
+Oracle is a database vendor that made Oracle and MySQL database.
+
+2. A driver is a special software which knows how to talk to an RDBMS.
+
+3. Every RDBMS has its own specific driver developed by the database vendor(The company
+which designs the dbms) and JDBC uses these drivers for communicating with target RDBMS.
+
+4. To manage all these drivers, JDBC internally uses a very special class called the
+DriverManager class, and it is found in the java.sql package.
+
+(connection pooling handles a lot of connections if too many, unrelated extra knowledge)
+-------------------------------------------------------------------------------------------
+
+Types of Drivers
+
+JDBC has 4 categories of drivers.
+
+1. Type 1 Driver (JDBC-ODBC Bridge Driver)
+2. Type 2 Driver(Native API Driver)
+3. Type 3 Driver (Network Driver)
+4. Type 4 Driver (Pure Java Driver or Thin Driver) <-best
+
+because the 4th is implemented in Java, the others are thick, implemented in C.
+Harder to convert them, thats why 4th is best.
+
